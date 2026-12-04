@@ -1,0 +1,22 @@
+@"
+
+# Large datasets and generated files
+CIC-IDS2017 Dataset/
+backend/chroma_db/
+backend/gensecnet.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+env/
+.env
+.env.*
+!.env.example
+*.log
+"@ | Add-Content .gitignore
+# Python virtual environment
+backend/venv/
+
+# Old Git history backup
+.git-backup/

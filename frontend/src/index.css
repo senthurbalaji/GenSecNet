@@ -1,0 +1,312 @@
+@import "tailwindcss";
+@source "./";
+
+@theme {
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --color-soc-950: #080b14;
+  --color-soc-900: #0b0f1b;
+  --color-soc-850: #111729;
+  --color-soc-800: #151e2f;
+  --color-soc-700: #202d40;
+  --color-soc-600: #2b3850;
+  --color-soc-500: #5f789d;
+  --color-soc-400: #9bb2d0;
+  --color-soc-300: #c6d2e3;
+  --color-soc-200: #e0e7f1;
+  --color-soc-100: #f4f6fc;
+  --color-soc-accent: #a78bfa;
+  --color-soc-accent-strong: #8b6cf0;
+  --color-soc-cyan: #35d5f0;
+
+  --color-slate-50: #f4f6fc;
+  --color-slate-100: #e0e7f1;
+  --color-slate-200: #c6d2e3;
+  --color-slate-300: #9bb2d0;
+  --color-slate-400: #8198b6;
+  --color-slate-500: #5f789d;
+  --color-slate-600: #405878;
+  --color-slate-700: #2b3850;
+  --color-slate-800: #151e2f;
+  --color-slate-900: #0b0f1b;
+  --color-slate-950: #080b14;
+  --color-gray-50: #f4f6fc;
+  --color-gray-100: #e0e7f1;
+  --color-gray-200: #c6d2e3;
+  --color-gray-300: #9bb2d0;
+  --color-gray-400: #8198b6;
+  --color-gray-500: #5f789d;
+  --color-gray-600: #405878;
+  --color-gray-700: #2b3850;
+  --color-gray-800: #111729;
+  --color-gray-850: #151e2f;
+  --color-gray-900: #080b14;
+  --color-violet-200: #bda9ff;
+  --color-violet-300: #a78bfa;
+  --color-violet-400: #a78bfa;
+  --color-violet-500: #8b6cf0;
+  --color-violet-600: #8b6cf0;
+  --color-violet-700: #6c55c6;
+  --color-blue-300: #4d8dce;
+  --color-blue-400: #4d8dce;
+  --color-blue-500: #4d8dce;
+  --color-blue-600: #4d8dce;
+  --color-blue-700: #3c73b0;
+  --color-cyan-300: #35d5f0;
+  --color-emerald-300: #21d6a1;
+  --color-emerald-400: #21d6a1;
+  --color-green-400: #21d6a1;
+  --color-green-500: #21d6a1;
+  --color-green-600: #21d6a1;
+  --color-green-700: #18ae84;
+  --color-amber-300: #ffc928;
+  --color-amber-400: #ffc928;
+  --color-amber-500: #ffc928;
+  --color-amber-600: #dca916;
+  --color-yellow-300: #ffc928;
+  --color-yellow-200: #ffc928;
+  --color-yellow-400: #dca916;
+  --color-orange-300: #ff9a4a;
+  --color-orange-400: #ff9a4a;
+  --color-orange-500: #ff9a4a;
+  --color-orange-600: #db7e35;
+  --color-red-300: #f0444b;
+  --color-red-400: #f0444b;
+  --color-red-500: #f0444b;
+  --color-red-600: #d9333a;
+  --color-rose-300: #f0444b;
+  --color-rose-400: #f0444b;
+  --color-rose-500: #f0444b;
+  --color-indigo-300: #8ea5ff;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 8px;
+  --radius-xl: 8px;
+  --radius-2xl: 8px;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: var(--font-sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #080b14;
+  color: #f4f6fc;
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #080b14;
+  color: #f4f6fc;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+[role="button"],
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 2px;
+}
+
+input:not([type="file"]):not([type="checkbox"]):not([type="radio"]),
+select,
+textarea {
+  min-height: 44px;
+  border: 1px solid #354157;
+  border-radius: 0;
+  background-color: #222d40;
+  color: #f4f6fc;
+  padding: 12px 14px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #5f789d;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #a78bfa;
+  outline: 2px solid rgb(167 139 250 / 18%);
+  outline-offset: 0;
+}
+
+input:not([type="file"]):not([type="checkbox"]):not([type="radio"]):focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #a78bfa !important;
+  outline-offset: 2px !important;
+}
+
+button[class*="bg-blue-"],
+button[class*="bg-green-"] {
+  border-radius: 0;
+  background-color: #a78bfa;
+  color: #fff;
+  transition: background-color 160ms ease;
+}
+
+button[class*="bg-blue-"]:hover,
+button[class*="bg-green-"]:hover {
+  background-color: #bda9ff;
+}
+
+button[type="submit"] {
+  color: #fff;
+}
+
+button:disabled {
+  opacity: 0.45 !important;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #161f30;
+}
+
+th {
+  padding: 14px 16px !important;
+  color: #9bb2d0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+td {
+  padding: 14px 16px !important;
+  border-bottom: 1px solid #293449;
+  color: #c6d2e3;
+  font-size: 13px;
+}
+
+tbody tr {
+  background-color: #151e2f;
+  transition: background-color 160ms ease;
+}
+
+tbody tr:hover {
+  background-color: #263449 !important;
+}
+
+svg[class*="lucide-"] {
+  stroke-width: 1.8;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .app-sidebar-header {
+    justify-content: center;
+    padding-inline: 8px;
+  }
+
+  .app-sidebar-brand-copy,
+  .app-sidebar-user-details,
+  .app-sidebar nav p,
+  .app-sidebar > div:nth-child(2) span {
+    display: none;
+  }
+
+  .app-sidebar nav {
+    padding-inline: 8px;
+  }
+
+  .app-sidebar nav a {
+    justify-content: center;
+    padding-inline: 0;
+    font-size: 0;
+  }
+
+  .app-sidebar nav a > svg:last-child {
+    display: none;
+  }
+
+  .app-sidebar > div:last-child > div {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .app-sidebar > div:last-child button {
+    padding: 8px;
+  }
+}
+
+::selection {
+  color: #fff;
+  background: rgb(167 139 250 / 55%);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0f1b;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 2px solid #0b0f1b;
+  border-radius: 999px;
+  background: #2b3850;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

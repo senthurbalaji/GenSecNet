@@ -1,0 +1,29 @@
+{
+    "dataset_mode": "cicids2017_subset_mixed",
+    "dataset_size": 10000,
+    "random_forest": {
+        "accuracy": 0.999,
+        "precision": 0.999001996007984,
+        "recall": 0.999,
+        "f1": 0.998999998999999,
+        "macro_f1": 0.998999998999999,
+        "confusion_matrix": [
+            [
+                1000,
+                0
+            ],
+            [
+                2,
+                998
+            ]
+        ],
+        "prediction_latency_ms": 0.04045721888542175
+    },
+    "logistic_regression": {
+        "accuracy": 0.989
+    },
+    "class_distribution": {
+        "DDoS": 5000,
+        "BENIGN": 5000
+    }
+}

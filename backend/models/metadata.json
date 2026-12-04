@@ -1,0 +1,7 @@
+{
+    "model_version": "rf-v1.1.0",
+    "training_date": "2026-10-01T13:32:39Z",
+    "dataset_mode": "cicids2017_subset_mixed",
+    "source_file": "C:\\Users\\senth\\OneDrive\\Documents\\Projects\\GenSecNet\\CIC-IDS2017 Dataset\\MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+    "seed": 42
+}
